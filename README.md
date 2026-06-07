@@ -22,15 +22,17 @@ A beginner-friendly, end-to-end feature engineering workflow on a classification
 ---
 
 ## 🗂️ Repository Structure
+```text
 Feature-Engineering/
+
 ├─ Feature Engineering Pdf
 │ checkpoits
 ├─ USA Saas Churn notebook
-│License
+├─ License
 ├─ requirements.txt
 ├─ README.md
 
-
+```
 
 ---
 
